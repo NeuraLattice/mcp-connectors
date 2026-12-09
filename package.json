@@ -1,0 +1,21 @@
+{
+  "name": "mcp-connectors",
+  "version": "1.0.0",
+  "description": "Free, read-only MCP servers for public data, built for Cloudflare Workers.",
+  "license": "MIT",
+  "author": "NeuraLattice",
+  "type": "module",
+  "private": true,
+  "scripts": {
+    "dev": "wrangler dev --config servers/${SERVER:-noaa}/wrangler.jsonc",
+    "check": "node scripts/smoke.mjs"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/server": "^2.3.0",
+    "agents": "^0.26.0",
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "wrangler": "^4.147.0"
+  }
+}
